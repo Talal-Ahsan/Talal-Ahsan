@@ -31,3 +31,12 @@ Co-engineered by **Talal Ahsan and Muhammad Usman** as a two-person team. We wor
 ---
 
 **🏆 Selected for the COMSATS Projects & Career Expo — December 22, 2026**
+
+
+## Featured Work
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **Sehat Sync** | Bilingual healthcare capstone built with Muhammad Usman. It connects symptom intake and explainable PyTorch risk estimates to appointment booking and WebRTC consultations. A separate rule-based fallback keeps the triage flow available when the FastAPI inference service is down. | React · Node.js · Express · MongoDB · Python · FastAPI · PyTorch · WebRTC · Socket.IO |
+| **[StudyTrack](https://github.com/Talal-Ahsan/studytrack-devops)** | Academic tracker for students, courses, and assignments backed by MySQL. Jenkins brings up the Docker Compose stack and runs Selenium browser tests. Kubernetes manifests include readiness and liveness probes for the web service. | Node.js · Express · MySQL · Jenkins · Selenium · Docker · Kubernetes |
+| **FloodMap** | Grid-based flood simulation with a Windows GUI and a command-line edition. It checks OpenMP results against a serial baseline and compares scheduling policies, thread counts, and chunk sizes on synthetic rainfall scenarios. | C++17 · OpenMP · Windows |
