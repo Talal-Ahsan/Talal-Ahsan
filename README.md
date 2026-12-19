@@ -4,18 +4,30 @@
 
 ## Sehat Sync
 
-**English/Urdu healthcare triage and teleconsultation · Final-year capstone**
+**AI-Powered Healthcare Triage & Telemedicine Platform**  
+*Final-Year Capstone · COMSATS University Islamabad*
 
-I co-built Sehat Sync as a two-person capstone at COMSATS. I worked across the React interface, Express APIs and Python inference service.
+Sehat Sync is an end-to-end digital healthcare platform that bridges the gap between early disease risk identification and specialist care through explainable AI, bilingual accessibility, and real-time teleconsultation.
 
-- **Patient and clinician workflows:** role-based access, retry-safe appointment booking and digital prescriptions.
-- **Risk assessment:** PyTorch models served through FastAPI, with SHAP explanations and a separate rule-based fallback when the model service is unavailable.
-- **Teleconsultations:** WebRTC video calls with Socket.IO signaling.
+Co-engineered by **Talal Ahsan and Muhammad Usman** as a two-person team. We worked across the full stack, from frontend architecture and backend services to AI inference and real-time communication.
 
-**Selected for the COMSATS Projects & Career Expo · December 22, 2026**
+### Engineering Highlights
 
-### Built with
+- **Explainable AI & Predictive Healthcare** — PyTorch-based risk assessment for cardiovascular disease, hypertension, and diabetes, with SHAP-powered explanations and automated triage.
+- **Bilingual & Voice-Enabled Accessibility** — English and Urdu symptom intake with speech recognition, designed to reduce linguistic barriers to healthcare access.
+- **Real-Time Telemedicine** — Browser-based video consultations powered by WebRTC and Socket.IO, integrated with specialist matching, appointment scheduling, and digital prescriptions.
+- **Clinical Decision Support** — AI-assisted clinical documentation and medication explanations with physician oversight and approval.
+- **Resilient System Architecture** — Decoupled AI inference services, rule-based fallback mechanisms, retry-safe appointment booking, and offline synchronization.
+- **Security & Privacy** — Role-based access control across four dedicated portals, JWT authentication, multi-factor authentication, and privacy-preserving healthcare analytics.
 
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-353B45?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-267653?style=flat-square&logo=mongodb&logoColor=white)
+### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat-square&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-B7412B?style=flat-square&logo=pytorch&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-353B45?style=flat-square&logo=socketdotio&logoColor=white)
+- **Frontend:** React.js · Vite · Tailwind CSS
+- **Backend:** Node.js · Express.js · MongoDB
+- **AI & ML:** Python · PyTorch · FastAPI · SHAP
+- **Real-Time Communication:** WebRTC · Socket.IO
+- **Security:** JWT · bcrypt · TOTP MFA
+
+---
+
+**🏆 Selected for the COMSATS Projects & Career Expo — December 22, 2026**
