@@ -1,6 +1,6 @@
 <h1 align="center">Talal Ahsan</h1>
 <p align="center"><strong>Full-Stack Development · Applied AI</strong><br>Final-year BS Computer Science · COMSATS University Islamabad</p>
-<p align="center"><a href="https://www.linkedin.com/in/talal-a-552171137/">Connect on LinkedIn</a></p>
+
 
 ## Sehat Sync
 
